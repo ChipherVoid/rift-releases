@@ -10,7 +10,7 @@
 **Private · Uncensored · Untracked**
 
 ### [⬇&nbsp; Download the latest version](https://github.com/ChipherVoid/rift-releases/releases/latest)
-
+<img src="rift-demo.gif" alt="RIFT in action" width="700">
 </div>
 
 ---
