@@ -11,6 +11,7 @@
 
 ### [⬇&nbsp; Download the latest version](https://github.com/ChipherVoid/rift-releases/releases/latest)
 <img src="rift-demo.gif?v=2" alt="RIFT in action" width="700">
+<img src="rift-home.png" alt="RIFT home screen" width="700">
 </div>
 
 ---
@@ -22,13 +23,18 @@
 ## ✨ Features
 
 - 🔒 **Privacy-first** — nothing leaves your PC. No telemetry, no account required.
-- 🛡️ **Built-in ad & tracker blocking** — public filter lists (AdGuard, StevenBlack, EasyPrivacy) updated locally, with anti-adblock-detection.
+- 🔎 **Uncensored multi-engine search** — four independent search levels plus a META "all" mode, so results others omit still surface. Optional **NO-AI** removes AI-overview boxes and an **exact** mode searches word-for-word.
+- 🛡️ **Built-in ad & tracker blocking** — public filter lists (AdGuard, StevenBlack, EasyPrivacy) updated locally, with anti-adblock-detection, anti-redirect and invisible pop-under / fake-download blocking.
 - 🧱 **Web Shield** — blocks malware and phishing domains (URLhaus, Phishing.Army), checked locally.
-- 🔑 **Encrypted password keychain** — your logins encrypted on-device.
-- 🌍 **Multilingual interface** — English, Italian, German, Spanish, switchable on the fly.
+- 🔑 **Encrypted password keychain** — logins encrypted on-device (DPAPI), with TOTP 2FA, a strong-password generator and **autofill**: open a site straight from the keychain and it fills the right account; a chooser appears when you have several accounts for one site.
+- 🌐 **Offline page translation** — whole-page translation by a local engine; works without internet after the first use.
+- 🧰 **Power right-click** — save images with the correct extension, copy image / link text, search the selection across engines, translate a selection, and **generate a QR code** for a link or image, fully offline.
+- ⬇️ **Download manager** — parallel downloads with pause and resume.
+- 🌍 **Multilingual interface** — English, Italian, German, Spanish and **Russian**, switchable on the fly.
 - 🔄 **Local-folder Sync** — sync across devices through a shared folder, end-to-end encrypted — no server needed.
 - 🧭 **Optional Mullvad VPN integration** (separate subscription).
-- 📖 **Reader mode + offline AI summary** — read and summarise pages locally, nothing uploaded.
+- 📖 **Reader mode + offline AI summary** — read and summarise pages with a **local Llama AI model** (RIFT's *Mente Locale*): on a new PC the model is **downloaded once**, then it runs **fully offline** — nothing is uploaded.
+- ⟳ **One-click Reset** — restore a fresh-install state (settings, history, site logins) while **keeping** your keychain, VPN and extensions, with a clear confirmation first.
 - ♻️ **Signed automatic updates** — every update is cryptographically verified (Ed25519) before it installs.
 
 ## ⬇️ Download
