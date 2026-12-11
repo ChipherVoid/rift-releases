@@ -2,7 +2,7 @@
 
 ![RIFT Browser](banner_4.png)
 
-![Version](https://img.shields.io/badge/version-5.1.5-35d0ff?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-5.1.6-35d0ff?style=for-the-badge)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-35d0ff?style=for-the-badge)
 ![.NET](https://img.shields.io/badge/.NET-10-7c5cff?style=for-the-badge)
 ![Updates](https://img.shields.io/badge/updates-signed%20Ed25519-36e08a?style=for-the-badge)
@@ -10,8 +10,8 @@
 **Private · Uncensored · Untracked**
 
 ### [⬇&nbsp; Download the latest version](https://github.com/ChipherVoid/rift-releases/releases/latest)
-<img src="rift-demo.gif?v=2" alt="RIFT in action" width="700">
-<img src="rift-home.png" alt="RIFT home screen" width="700">
+<img src="rift-startup.webp" alt="RIFT startup" width="700">
+<img src="rift-home.png?v=516" alt="RIFT home screen" width="700">
 </div>
 
 ---
@@ -29,9 +29,9 @@
 - 🔑 **Encrypted password keychain** — logins encrypted on-device (DPAPI), with TOTP 2FA, a strong-password generator and **autofill**: open a site straight from the keychain and it fills the right account; a chooser appears when you have several accounts for one site.
 - 🌐 **Offline page translation** — whole-page translation by a local engine; works without internet after the first use.
 - 🧰 **Power right-click** — save images with the correct extension, copy image / link text, search the selection across engines, translate a selection, and **generate a QR code** for a link or image, fully offline.
-- ⬇️ **Download manager** — parallel downloads with pause and resume.
+- ⬇️ **Download manager** — parallel downloads with pause and resume (even after a restart), an optional **bandwidth limit** and one-click **SHA-256** file verification.
 - 🌍 **Multilingual interface** — English, Italian, German, Spanish and **Russian**, switchable on the fly.
-- 🔄 **Local-folder Sync** — sync across devices through a shared folder, end-to-end encrypted — no server needed.
+- 🔄 **Local-folder Sync** — sync across devices through a shared folder (or WebDAV), end-to-end encrypted, with optional **automatic background sync** — no server needed.
 - 🧭 **Optional Mullvad VPN integration** (separate subscription).
 - 📖 **Reader mode + offline AI summary** — read and summarise pages with a **local Llama AI model** (RIFT's *Mente Locale*): on a new PC the model is **downloaded once**, then it runs **fully offline** — nothing is uploaded.
 - ⟳ **One-click Reset** — restore a fresh-install state (settings, history, site logins) while **keeping** your keychain, VPN and extensions, with a clear confirmation first.
