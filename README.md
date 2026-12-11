@@ -41,6 +41,18 @@
 
 Grab the latest installer from the **[Releases](https://github.com/ChipherVoid/rift-releases/releases/latest)** page. A short, multilingual installation guide (EN · IT · DE · ES · RU) is attached to every release.
 
+## 🐞 Report a bug · Segnala un bug
+
+A public page to send **bug reports and suggestions** for RIFT — **no account, no sign-up, no tracking**. This is how RIFT gets more stable and gains the features people actually ask for: every report goes straight to the developer. Pick your language on the page (EN · IT · DE · ES · RU).
+
+### → https://chiphervoid.github.io/rift-support/
+
+- 🇬🇧 **EN** — Report a bug or suggestion (no account needed). Your feedback makes RIFT more stable and shapes new features.
+- 🇮🇹 **IT** — Segnala un bug o un suggerimento (senza registrazione). Il tuo contributo rende RIFT più stabile e guida le nuove funzioni.
+- 🇩🇪 **DE** — Melde einen Fehler oder Vorschlag (ohne Konto). Dein Feedback macht RIFT stabiler und gestaltet neue Funktionen.
+- 🇪🇸 **ES** — Reporta un error o sugerencia (sin cuenta). Tus comentarios hacen RIFT más estable y dan forma a nuevas funciones.
+- 🇷🇺 **RU** — Сообщите об ошибке или предложении (без аккаунта). Ваш отзыв делает RIFT стабильнее и формирует новые функции.
+
 ## 🛡️ Is it safe? · È sicuro?
 
 **EN —** The installer is single-file, obfuscated .NET and **not code-signed yet**, which security heuristics sometimes mistake for malware. On VirusTotal **only 1 of 66 engines** flags it — Zillya, with a generic `GenericML` label (an automatic AI guess, not a recognised virus). Every major engine — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — reports it **clean**.
