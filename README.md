@@ -114,3 +114,7 @@ This public repository hosts the **signed installers** and the **auto-update fee
 RIFT is built with open-source components and **credits them all** — ad/tracker filter lists such as EasyList, EasyPrivacy, AdGuard and the Public Suffix List, plus WireGuard, llama.cpp, Bergamot and LibreSpeed for the speed test. Nothing is sent to third parties.
 
 **Full third-party notices, authors and licenses:** https://github.com/ChipherVoid/rift-releases/blob/main/THIRD-PARTY-NOTICES.md
+
+
+> 🦙 **Built with Llama** — RIFT's offline AI uses **Meta Llama 3.2**, text-only, run locally on your PC. *Llama 3.2 is licensed under the Llama 3.2 Community License, © Meta Platforms, Inc. All Rights Reserved.* License: https://www.llama.com/llama3_2/license/
+> 
