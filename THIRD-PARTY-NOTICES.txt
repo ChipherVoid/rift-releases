@@ -147,6 +147,17 @@ F) ON-DEMAND AI MODELS
   licenses.
 
 ==================================================================
+G) FONTS
+==================================================================
+Used in the in-app guide (the main UI uses the Windows system font
+Consolas, referenced by name, not redistributed):
+
+- JetBrains Mono — SIL Open Font License 1.1
+  https://github.com/JetBrains/JetBrainsMono
+- IBM Plex Sans — SIL Open Font License 1.1
+  https://github.com/IBM/plex
+
+==================================================================
 Trademarks
 ==================================================================
 "WireGuard" and the WireGuard logo are registered trademarks of

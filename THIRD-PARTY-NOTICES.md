@@ -67,6 +67,15 @@ RIFT’s optional ad/tracker/malware blocking downloads the following public fil
 - **Offline AI (“Mente Locale”):** the local language model (GGUF) is downloaded on demand from its original publisher and remains under **that model’s own license**. RIFT does not redistribute it.
 - **Offline translation:** the **Bergamot / Firefox Translations** NMT models are downloaded on demand from Mozilla and remain under their own licenses.
 
+## 🔤 Fonts
+
+Used in the in-app guide. The main UI uses the Windows system font **Consolas** (referenced by name, not redistributed).
+
+| Font | License | Source |
+|---|---|---|
+| JetBrains Mono | SIL Open Font License 1.1 | <https://github.com/JetBrains/JetBrainsMono> |
+| IBM Plex Sans | SIL Open Font License 1.1 | <https://github.com/IBM/plex> |
+
 ---
 
 ## ™️ Trademarks
