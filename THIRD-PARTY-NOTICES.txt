@@ -1,0 +1,161 @@
+RIFT Browser — Third-Party Notices & Credits
+Created by CipherVoid
+Last updated: 2026-12-14
+==================================================================
+
+RIFT Browser is built on, and/or redistributes, the third-party
+components listed below. Each component remains the property of its
+authors and is governed by its own license and copyright.
+
+Components marked "DOWNLOADED ON DEMAND" are fetched at runtime from
+their original source and are NOT redistributed inside RIFT's
+installer; they are listed here for transparency and attribution.
+
+RIFT Browser itself, and its own source code, are proprietary
+software — © CipherVoid, all rights reserved (see NOTICE.txt).
+
+==================================================================
+A) RUNTIME & FRAMEWORK
+==================================================================
+- .NET Runtime (Microsoft) — MIT License
+  https://github.com/dotnet/runtime
+
+- Microsoft Edge WebView2 Runtime — Microsoft Software License Terms
+  (redistributable runtime)
+  https://developer.microsoft.com/microsoft-edge/webview2/
+
+==================================================================
+B) LIBRARIES (NuGet)
+==================================================================
+- Microsoft.Web.WebView2 — Microsoft — proprietary, redistributable
+  https://www.nuget.org/packages/Microsoft.Web.WebView2
+
+- BouncyCastle.Cryptography — MIT License
+  https://www.bouncycastle.org/
+
+- Konscious.Security.Cryptography.Argon2 — MIT License
+  https://github.com/kmaragon/Konscious.Security.Cryptography
+
+- NetSparkleUpdater (SparkleUpdater + UI.WinForms.NetCore) — MIT License
+  https://github.com/NetSparkleUpdater/NetSparkle
+
+- LLamaSharp + LLamaSharp.Backend.Cpu — MIT License
+  .NET bindings for llama.cpp (MIT — https://github.com/ggml-org/llama.cpp)
+  https://github.com/SciSharp/LLamaSharp
+
+- LibreHardwareMonitorLib — Mozilla Public License 2.0 (MPL-2.0)
+  Source of the MPL-covered files:
+  https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+
+- BergamotTranslatorSharp — wraps the Bergamot translator
+  (Mozilla, MPL-2.0) and Marian-NMT (MIT)
+  https://github.com/browsermt/bergamot-translator
+  https://github.com/marian-nmt/marian
+
+==================================================================
+C) NETWORK / VPN (bundled, UNMODIFIED binaries)
+==================================================================
+1) WireGuard for Windows — file: wireguard.exe
+   RIFT bundles the official, UNMODIFIED "wireguard.exe" and invokes
+   it solely through its documented command-line interface.
+   Source:  https://git.zx2c4.com/wireguard-windows/
+   License: MIT
+
+     Copyright (C) 2018-2022 WireGuard LLC. All Rights Reserved.
+
+     Permission is hereby granted, free of charge, to any person
+     obtaining a copy of this software and associated documentation
+     files (the "Software"), to deal in the Software without
+     restriction, including without limitation the rights to use,
+     copy, modify, merge, publish, distribute, sublicense, and/or
+     sell copies of the Software, and to permit persons to whom the
+     Software is furnished to do so, subject to the following
+     conditions:
+
+     The above copyright notice and this permission notice shall be
+     included in all copies or substantial portions of the Software.
+
+     THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+     EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+     OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+     NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+     HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+     WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+     FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+     OTHER DEALINGS IN THE SOFTWARE.
+
+2) Wintun (embedded inside wireguard.exe)
+   Used only through its public API and redistributed UNMODIFIED as
+   part of wireguard.exe, with all proprietary notices intact.
+   Source:  https://git.zx2c4.com/wintun/
+   License: Wintun prebuilt-binaries license
+            https://git.zx2c4.com/wintun/tree/prebuilt-binaries-license.txt
+
+3) WireGuardNT (kernel driver used by wireguard.exe)
+   Used through its public API only, UNMODIFIED, with notices intact.
+   Source:  https://git.zx2c4.com/wireguard-nt/
+   License: WireGuardNT prebuilt-binaries license
+            https://git.zx2c4.com/wireguard-nt/tree/prebuilt-binaries-license.txt
+
+==================================================================
+D) NETWORK SPEED TEST
+==================================================================
+- LibreSpeed — LGPL-3.0
+  https://github.com/librespeed/speedtest
+  RIFT measures connection speed using LibreSpeed, an open-source,
+  self-hostable speed-test. RIFT does not bundle or redistribute any
+  proprietary third-party speed-test client.
+
+==================================================================
+E) AD / TRACKER / MALWARE FILTER LISTS  (DOWNLOADED ON DEMAND)
+==================================================================
+RIFT's optional ad/tracker/malware blocking downloads the following
+public filter lists directly from their maintainers at runtime. They
+are NOT redistributed inside RIFT. Full credit to their authors:
+
+- EasyList, EasyPrivacy, EasyList Italy
+  (C) The EasyList authors — dual-licensed GPLv3 / CC BY-SA 3.0
+  https://easylist.to
+
+- AdGuard DNS filter — (C) AdGuard — GPLv3
+  https://github.com/AdguardTeam/AdGuardSDNSFilter
+
+- StevenBlack/hosts — (C) Steven Black — MIT License
+  https://github.com/StevenBlack/hosts
+
+- HaGeZi DNS Blocklists — (C) hagezi — GPLv3
+  https://github.com/hagezi/dns-blocklists
+
+- Phishing Army blocklist — (C) Andrea Draghetti
+  https://phishing.army  (see upstream license)
+
+- urlhaus-based malware-filter — (C) the malware-filter project
+  https://gitlab.com/malware-filter  (see upstream license)
+
+- Public Suffix List — (C) Mozilla Foundation and contributors — MPL-2.0
+  https://publicsuffix.org
+
+==================================================================
+F) ON-DEMAND AI MODELS
+==================================================================
+- Offline AI ("Mente Locale"): the local language model (GGUF format)
+  is downloaded on demand from its original publisher and remains
+  under that model's own license. RIFT does not redistribute it.
+
+- Offline translation: the Bergamot / Firefox Translations NMT models
+  are downloaded on demand from Mozilla and remain under their own
+  licenses.
+
+==================================================================
+Trademarks
+==================================================================
+"WireGuard" and the WireGuard logo are registered trademarks of
+Jason A. Donenfeld. All other product names, logos and brands are the
+property of their respective owners and are used here for
+identification purposes only. RIFT Browser is an independent project
+and is not sponsored by, affiliated with, or endorsed by any of them.
+
+==================================================================
+Contact for any licensing question or request:
+    CipherVoid — ciphervoid@tutamail.com
+==================================================================
