@@ -105,3 +105,12 @@ This public repository hosts the **signed installers** and the **auto-update fee
 *Created by **CipherVoid*** · `ciphervoid@tutamail.com`
 
 </div>
+
+
+---
+
+## 📜 Open-source credits & licenses
+
+RIFT is built with open-source components and **credits them all** — ad/tracker filter lists such as EasyList, EasyPrivacy, AdGuard and the Public Suffix List, plus WireGuard, llama.cpp, Bergamot and LibreSpeed for the speed test. Nothing is sent to third parties.
+
+**Full third-party notices, authors and licenses:** https://github.com/ChipherVoid/rift-releases/blob/main/THIRD-PARTY-NOTICES.md
