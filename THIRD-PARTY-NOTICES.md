@@ -64,8 +64,19 @@ RIFT’s optional ad/tracker/malware blocking downloads the following public fil
 
 ## 🧠 On-demand AI models
 
-- **Offline AI (“Mente Locale”):** the local language model (GGUF) is downloaded on demand from its original publisher and remains under **that model’s own license**. RIFT does not redistribute it.
-- **Offline translation:** the **Bergamot / Firefox Translations** NMT models are downloaded on demand from Mozilla and remain under their own licenses.
+### 🦙 Built with Llama
+
+RIFT's offline AI ("Mente Locale") is **Built with Llama**. It uses **Meta Llama 3.2 1B Instruct** (text-only), downloaded on demand from Hugging Face and run **locally** on your PC; RIFT does not redistribute the model.
+
+> **Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.**
+
+| Model | License | Terms |
+|---|---|---|
+| Meta Llama 3.2 1B Instruct | Llama 3.2 Community License (commercial use permitted) | <https://www.llama.com/llama3_2/license/> · AUP: <https://www.llama.com/llama3_2/use-policy> |
+
+### Offline translation
+
+The **Bergamot / Firefox Translations** NMT models are downloaded on demand from Mozilla and remain under their own licenses.
 
 ## 🔤 Fonts
 
