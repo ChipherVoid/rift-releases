@@ -2,11 +2,11 @@
 
 ![RIFT Browser](banner_4.png)
 
-![Version](https://img.shields.io/badge/version-5.1.7-35d0ff?style=for-the-badge)
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-35d0ff?style=for-the-badge)
-![.NET](https://img.shields.io/badge/.NET-10-7c5cff?style=for-the-badge)
-![Updates](https://img.shields.io/badge/updates-signed%20Ed25519-36e08a?style=for-the-badge)
-![Downloads](https://img.shields.io/github/downloads/ChipherVoid/rift-releases/total?style=for-the-badge&label=downloads&color=36e08a)
+![Version](https://badgen.net/badge/version/5.1.7/35d0ff)
+![Windows](https://badgen.net/badge/Windows/10%20%7C%2011/35d0ff)
+![.NET](https://badgen.net/badge/.NET/10/7c5cff)
+![Updates](https://badgen.net/badge/updates/signed%20Ed25519/36e08a)
+![Downloads](https://badgen.net/github/assets-dl/ChipherVoid/rift-releases?label=downloads&color=36e08a)
 
 **Private · Uncensored · Untracked**
 
