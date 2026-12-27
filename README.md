@@ -34,6 +34,9 @@
 - 🌍 **Multilingual interface** — English, Italian, German, Spanish and **Russian**, switchable on the fly.
 - 🔄 **Local-folder Sync** — sync across devices through a shared folder (or WebDAV), end-to-end encrypted, with optional **automatic background sync** — no server needed.
 - 🧭 **Optional Mullvad VPN integration** (separate subscription).
+- 🧭 **VPN coverage modes** — route the **whole PC** or **browser-only** through Mullvad, with instant switching.
+- 🗂️ **Containers** — isolated tabs with separate cookies/logins (e.g. two accounts on the same site).
+- 🧅 **Onion / Tor access** — open `.onion` sites through the Tor network, with anti-leak protections *(not a replacement for the Tor Browser)*.
 - 📖 **Reader mode + offline AI summary** — read and summarise pages with a **local Llama AI model** (RIFT's *Mente Locale*): on a new PC the model is **downloaded once**, then it runs **fully offline** — nothing is uploaded.
 - ⟳ **One-click Reset** — restore a fresh-install state (settings, history, site logins) while **keeping** your keychain, VPN and extensions, with a clear confirmation first.
 - ♻️ **Signed automatic updates** — every update is cryptographically verified (Ed25519) before it installs.
