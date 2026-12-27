@@ -2,17 +2,17 @@
 
 ![RIFT Browser](banner_4.png)
 
-![Version](https://img.shields.io/badge/version-5.1.6-35d0ff?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-5.1.7-35d0ff?style=for-the-badge)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-35d0ff?style=for-the-badge)
 ![.NET](https://img.shields.io/badge/.NET-10-7c5cff?style=for-the-badge)
 ![Updates](https://img.shields.io/badge/updates-signed%20Ed25519-36e08a?style=for-the-badge)
-![Downloads](https://img.shields.io/github/downloads/ChipherVoid/rift-releases/latest/RIFT-Browser-Setup-5.1.6.exe?style=for-the-badge&label=downloads&color=36e08a)
+![Downloads](https://img.shields.io/github/downloads/ChipherVoid/rift-releases/latest/RIFT-Browser-Setup-5.1.7.exe?style=for-the-badge&label=downloads&color=36e08a)
 
 **Private · Uncensored · Untracked**
 
 ### [⬇&nbsp; Download the latest version](https://github.com/ChipherVoid/rift-releases/releases/latest)
 <img src="rift-startup.webp" alt="RIFT startup" width="700">
-<img src="rift-home.png?v=516" alt="RIFT home screen" width="700">
+<img src="rift-home.png?v=517" alt="RIFT home screen" width="700">
 </div>
 
 ---
@@ -59,21 +59,21 @@ A public page to send **bug reports and suggestions** for RIFT — **no account,
 
 ## 🛡️ Is it safe? · È sicuro?
 
-**EN —** The installer is single-file, obfuscated .NET and **not code-signed yet**, which security heuristics sometimes mistake for malware. On VirusTotal **only 1 of 66 engines** flags it — Zillya, with a generic `GenericML` label (an automatic AI guess, not a recognised virus). Every major engine — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — reports it **clean**.
+**EN —** The installer is now **code-signed** (Certum). On VirusTotal **0 of 57 engines** flag it — **no detections at all**. Every major engine — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — reports it **clean**.
 
-**IT —** L'installer è un file unico .NET offuscato e **non ancora firmato**, cosa che le euristiche degli antivirus a volte confondono con malware. Su VirusTotal **solo 1 motore su 66** lo segnala — Zillya, con un'etichetta generica `GenericML` (ipotesi automatica di una AI, non un virus riconosciuto). Tutti i grandi — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — lo danno **pulito**.
+**IT —** L'installer ora è **firmato** (Certum). Su VirusTotal **0 motori su 57** lo segnalano — **nessun rilevamento**. Tutti i grandi — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — lo danno **pulito**.
 
 <div align="center">
-<img src="vt_5.1.6.jpg" alt="VirusTotal 1/66 — false positive" width="720">
+<img src="vt_5.1.7.png" alt="VirusTotal 0/57 — clean" width="720">
 </div>
 
-🔗 **Verify / Verifica:** [VirusTotal report](https://www.virustotal.com/gui/file/b50553876fa791127a4e07626f3496b3d60c640831073860c5d8a2dce2abe8f5)
+🔗 **Verify / Verifica:** [VirusTotal report](https://www.virustotal.com/gui/file/cbd071058d638c8d430cd0c093ad3b7718ed7a0b6768c0c975a9c25792d9fca0)
 
 ## 🔏 Code signing · Firma digitale
 
-**EN —** This release (5.1.6) is **not yet code-signed**, so Windows SmartScreen shows an "unknown publisher" warning on first run. Due to problems encountered with the certificate verification process, signing couldn't make it into this build. The signing certificate has already been **purchased**, and code signing will be in place starting with **RIFT Browser 5.1.7** — after which the warning disappears.
+**EN —** Starting with **RIFT Browser 5.1.7**, the app is **code-signed** (Certum). The "unknown publisher" message is gone. Windows SmartScreen may still show a notice on a brand-new signature until its reputation builds up as more people download it.
 
-**IT —** Questa release (5.1.6) **non è ancora firmata**, quindi Windows SmartScreen mostra l'avviso "editore sconosciuto" al primo avvio. A causa di problemi riscontrati con la procedura di verifica del certificato, la firma non è rientrata in questa build. Il certificato di firma è già stato **acquistato**, e la firma arriverà a partire da **RIFT Browser 5.1.7** — dopodiché l'avviso sparirà.
+**IT —** A partire da **RIFT Browser 5.1.7**, l'app è **firmata** (Certum). L'avviso "editore sconosciuto" non compare più. Windows SmartScreen potrebbe mostrare ancora un avviso su una firma nuova finché non matura la reputazione con i download.
 
 ## 💻 Requirements
 
@@ -109,15 +109,13 @@ This public repository hosts the **signed installers** and the **auto-update fee
 
 </div>
 
-
 ---
 
 ## 📜 Open-source credits & licenses
 
-RIFT is built with open-source components and **credits them all** — ad/tracker filter lists such as EasyList, EasyPrivacy, AdGuard and the Public Suffix List, plus WireGuard, llama.cpp, Bergamot and LibreSpeed for the speed test. Nothing is sent to third parties.
+RIFT is built with open-source components and **credits them all** — ad/tracker filter lists such as EasyList, EasyPrivacy, AdGuard and the Public Suffix List, plus WireGuard, llama.cpp, Bergamot and LibreSpeed for the speed test, and the Tor Expert Bundle for Onion mode. Nothing is sent to third parties.
 
 **Full third-party notices, authors and licenses:** https://github.com/ChipherVoid/rift-releases/blob/main/THIRD-PARTY-NOTICES.md
 
-
 > 🦙 **Built with Llama** — RIFT's offline AI uses **Meta Llama 3.2**, text-only, run locally on your PC. *Llama 3.2 is licensed under the Llama 3.2 Community License, © Meta Platforms, Inc. All Rights Reserved.* License: https://www.llama.com/llama3_2/license/
-> 
+>
