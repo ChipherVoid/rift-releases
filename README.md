@@ -2,11 +2,11 @@
 
 ![RIFT Browser](banner_4.png)
 
-![Version](https://badgen.net/badge/version/5.1.7/35d0ff)
+![Version](https://badgen.net/badge/version/5.1.8/35d0ff)
 ![Windows](https://badgen.net/badge/Windows/10%20%7C%2011/35d0ff)
 ![.NET](https://badgen.net/badge/.NET/10/7c5cff)
 ![Updates](https://badgen.net/badge/updates/signed%20Ed25519/36e08a)
-![Downloads](https://badgen.net/github/assets-dl/ChipherVoid/rift-releases?label=downloads&color=36e08a)
+![Downloads](https://badgen.net/github/assets-dl/ChipherVoid/rift-releases/v5.1.8/RIFT-Browser-Setup-5.1.8.exe?label=downloads&color=36e08a)
 
 **Private · Uncensored · Untracked**
 
@@ -33,8 +33,10 @@
 - ⬇️ **Download manager** — parallel downloads with pause and resume (even after a restart), an optional **bandwidth limit** and one-click **SHA-256** file verification.
 - 🌍 **Multilingual interface** — English, Italian, German, Spanish and **Russian**, switchable on the fly.
 - 🔄 **Local-folder Sync** — sync across devices through a shared folder (or WebDAV), end-to-end encrypted, with optional **automatic background sync** — no server needed.
+- 🪟 **Multiple windows & tear-off tabs** — open several independent browser windows and drag a tab out into its own window (or dock it back); your open tabs are restored on restart.
 - 🧭 **Optional Mullvad VPN integration** (separate subscription).
 - 🧭 **VPN coverage modes** — route the **whole PC** or **browser-only** through Mullvad, with instant switching.
+- 🗺️ **Per-country windows** — open a window that routes through a chosen country (SOCKS5) with WebRTC-leak protection, so you can browse as if you were there.
 - 🗂️ **Containers** — isolated tabs with separate cookies/logins (e.g. two accounts on the same site).
 - 🧅 **Onion / Tor access** — open `.onion` sites through the Tor network, with anti-leak protections *(not a replacement for the Tor Browser)*.
 - 📖 **Reader mode + offline AI summary** — read and summarise pages with a **local Llama AI model** (RIFT's *Mente Locale*): on a new PC the model is **downloaded once**, then it runs **fully offline** — nothing is uploaded.
@@ -59,15 +61,15 @@ A public page to send **bug reports and suggestions** for RIFT — **no account,
 
 ## 🛡️ Is it safe? · È sicuro?
 
-**EN —** The installer is now **code-signed** (Certum). On VirusTotal **0 of 57 engines** flag it — **no detections at all**. Every major engine — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — reports it **clean**.
+**EN —** The installer is **code-signed** (Certum). On VirusTotal **1 of 68 engines** flags it — a **single machine-learning false positive** (Zillya, *"Trojan.GenericML"*). This is a known side effect of RIFT's **code protection**: the anti-reverse-engineering layer encrypts the program's code, and a few heuristic/ML scanners are over-cautious with protected binaries — it is **not** a real threat. Every major engine — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — reports it **clean**, and the file is **digitally signed**.
 
-**IT —** L'installer ora è **firmato** (Certum). Su VirusTotal **0 motori su 57** lo segnalano — **nessun rilevamento**. Tutti i grandi — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — lo danno **pulito**.
+**IT —** L'installer è **firmato** (Certum). Su VirusTotal **1 motore su 68** lo segnala — un **singolo falso positivo euristico/ML** (Zillya, *"Trojan.GenericML"*). È un effetto noto della **protezione del codice** di RIFT: il livello anti-reverse-engineering cifra il codice del programma e alcuni scanner ML sono eccessivamente prudenti con i binari protetti — **non** è una minaccia reale. Tutti i grandi — Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG, McAfee, Sophos, Symantec, Trend Micro, CrowdStrike… — lo danno **pulito**, e il file è **firmato digitalmente**.
 
 <div align="center">
-<img src="vt_5.1.7.png" alt="VirusTotal 0/57 — clean" width="720">
+<img src="vt_5.1.8.png" alt="VirusTotal 1/68 — single ML false positive, file digitally signed" width="720">
 </div>
 
-🔗 **Verify / Verifica:** [VirusTotal report](https://www.virustotal.com/gui/file/cbd071058d638c8d430cd0c093ad3b7718ed7a0b6768c0c975a9c25792d9fca0)
+🔗 **Verify / Verifica:** [VirusTotal report](https://www.virustotal.com/gui/file/fe1235562181ddcd70d5c47e1515b394e557ef1eb8821162d2cf4d8fbb0a7b7a)
 
 ## 🔏 Code signing · Firma digitale
 
