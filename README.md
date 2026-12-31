@@ -36,7 +36,7 @@
 - 🪟 **Multiple windows & tear-off tabs** — open several independent browser windows and drag a tab out into its own window (or dock it back); your open tabs are restored on restart.
 - 🧭 **Optional Mullvad VPN integration** (separate subscription).
 - 🧭 **VPN coverage modes** — route the **whole PC** or **browser-only** through Mullvad, with instant switching.
-- 🗺️ **Per-country windows** — open a window that routes through a chosen country (SOCKS5) with WebRTC-leak protection, so you can browse as if you were there.
+- 🌍 **A different country for every tab — at the same time** *(with a Mullvad subscription)* — give each window (or torn-off tab) its own exit country and keep them open **side by side**: one in Italy, one in Switzerland, one in Germany, all at once. SOCKS5 multihop, WebRTC-leak protection, no UAC prompts.
 - 🗂️ **Containers** — isolated tabs with separate cookies/logins (e.g. two accounts on the same site).
 - 🧅 **Onion / Tor access** — open `.onion` sites through the Tor network, with anti-leak protections *(not a replacement for the Tor Browser)*.
 - 📖 **Reader mode + offline AI summary** — read and summarise pages with a **local Llama AI model** (RIFT's *Mente Locale*): on a new PC the model is **downloaded once**, then it runs **fully offline** — nothing is uploaded.
