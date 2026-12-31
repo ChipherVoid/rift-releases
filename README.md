@@ -6,7 +6,7 @@
 ![Windows](https://badgen.net/badge/Windows/10%20%7C%2011/35d0ff)
 ![.NET](https://badgen.net/badge/.NET/10/7c5cff)
 ![Updates](https://badgen.net/badge/updates/signed%20Ed25519/36e08a)
-![Downloads](https://badgen.net/github/assets-dl/ChipherVoid/rift-releases/v5.1.8/RIFT-Browser-Setup-5.1.8.exe?label=downloads&color=36e08a)
+![Downloads](https://img.shields.io/github/downloads/ChipherVoid/rift-releases/v5.1.8/RIFT-Browser-Setup-5.1.8.exe?label=downloads&color=36e08a)
 
 **Private · Uncensored · Untracked**
 
