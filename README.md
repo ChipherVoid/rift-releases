@@ -50,7 +50,7 @@
 - 🌐 **Offline page translation** — whole-page translation by a local engine; works without internet after the first use.
 - 🧰 **Power right-click** — save images with the correct extension, copy image / link text, search the selection across engines, translate a selection, and **generate a QR code** for a link or image, fully offline.
 - ⬇️ **Download manager** — parallel downloads with pause and resume (even after a restart), an optional **bandwidth limit** and one-click **SHA-256** file verification.
-- 🌍 **Multilingual interface** — English, Italian, German, Spanish and **Russian**, switchable on the fly.
+- **Multilingual interface** 🇮🇹 🇬🇧 🇪🇸 🇩🇪 🇷🇺 — available in 5 languages (Italian, English, Spanish, German, Russian), switchable on the fly. / Interfaccia in 5 lingue (italiano, inglese, spagnolo, tedesco, russo), cambiabili al volo.
 - 🔄 **Local-folder Sync** — sync across devices through a shared folder (or WebDAV), end-to-end encrypted, with optional **automatic background sync** — no server needed.
 - 🪟 **Multiple windows & tear-off tabs** — open several independent browser windows and drag a tab out into its own window (or dock it back); your open tabs are restored on restart.
 - 🧭 **Optional Mullvad VPN integration** (separate subscription).
