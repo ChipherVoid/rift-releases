@@ -21,6 +21,25 @@
 
 **RIFT Browser** keeps your browsing on your own machine. Protection is built in, not bolted on: ad/tracker blocking, a malware & phishing shield and anti-fingerprinting all run **locally** — no data is sent to third parties. It's a self-contained Windows app built on **WebView2 (Chromium)** and **.NET 10**.
 
+## 🆕 Novita' 5.1.9 / What's new in 5.1.9
+
+**🇮🇹**
+- **Scudo Web piu' rigido** — i siti in liste pubbliche malware/phishing non sono piu' apribili (niente "Procedi comunque" / "Apri sempre questo sito"; blocco fail-closed). Lo sblocco resta solo per i siti bloccati manualmente dall'utente.
+- **Protezione del codice rafforzata.**
+- **LEGGI** (lettura ad alta voce) ora legge **solo il testo dell'articolo**.
+- **Traduttore offline piu' veloce.**
+- Sensori: etichetta **"VPN ~"** sotto VPN/datacenter.
+
+**🇬🇧**
+- **Stricter Web Shield** — malware/phishing sites can no longer be opened (no "Proceed anyway" / "Always open this site"; fail-closed). Unblocking remains only for sites you blocked manually.
+- **Stronger code protection.**
+- **READ ALOUD** now reads **only the article text**.
+- **Faster offline translator.**
+- Sensors: **"VPN ~"** label under VPN/datacenter.
+
+---
+
+
 ## ✨ Features
 
 - 🔒 **Privacy-first** — nothing leaves your PC. No telemetry, no account required.
